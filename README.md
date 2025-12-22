@@ -29,37 +29,6 @@ The user provides the prompt directly in the URL.
 
 ### Endpoint
 
-# GIF Generator API
-
-This project is a simple GIF generator built using **Node.js**, **TypeScript**, **AWS Lambda**, and the **Giphy API**.
-
-The application is written in **TypeScript**, compiled to **JavaScript**, and deployed to **AWS Lambda** using a **Lambda Function URL**. No frontend UI is required.
-
----
-
-## Features
-- Accepts a prompt directly from the URL
-- Fetches a GIF from the Giphy API
-- Returns the GIF rendered directly in the browser (HTML response)
-- Uses AWS Lambda Function URL for public access
-
----
-
-## Tech Stack
-- TypeScript → JavaScript
-- Node.js
-- AWS Lambda
-- Giphy API
-
----
-
-## API Usage
-
-This project uses an **AWS Lambda Function URL**.  
-The user provides the prompt directly in the URL.
-
-### Endpoint
-
 GET {function-url}/gif-gen/{prompt}
 ### Example
 https://<lambda-function-url>/gif-gen/cat
