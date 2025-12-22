@@ -16,7 +16,7 @@ interface GiphyResponse {
 }
 
 const GIPHY_KEY = process.env.GIPHY_API_KEY;
-const GIPHY_BASE = "https://api.giphy.com/v1/gifs/search";
+const GIPHY_BASE = process.env.GIPHY_BASE_URL;
 
 const jsonResp = (body: unknown, status = 200) => ({
   statusCode: status,
